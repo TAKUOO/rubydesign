@@ -1,0 +1,47 @@
+/* Scoped to the front-page editorial section. */
+#ruby-focus{--rf-ink:#172527;--rf-muted:#506365;--rf-paper:#f6f5ef;--rf-line:#c7d3cd;--rf-accent:#17654f;background:var(--rf-paper);color:var(--rf-ink);font-family:Arial,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.7;overflow:hidden}
+#ruby-focus *,#ruby-focus *::before,#ruby-focus *::after{box-sizing:border-box}
+#ruby-focus .rf-wrap{width:min(1240px,90%);margin:0 auto}
+#ruby-focus p,#ruby-focus h1,#ruby-focus h2,#ruby-focus h3{margin:0;padding:0;color:inherit}
+#ruby-focus h1{font-size:clamp(38px,5.4vw,82px);font-weight:700;line-height:1.24;letter-spacing:-.055em}
+#ruby-focus h2{font-size:clamp(28px,3.1vw,48px);line-height:1.35;letter-spacing:-.04em;font-weight:700}
+#ruby-focus h3{font-size:clamp(20px,2vw,30px);line-height:1.4;font-weight:700}
+#ruby-focus .rf-hero{padding:clamp(42px,6vw,100px) 0;border-bottom:1px solid var(--rf-line)}
+#ruby-focus .rf-hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:5%;align-items:center}
+#ruby-focus .rf-kicker,#ruby-focus .rf-en,#ruby-focus .rf-art-top,#ruby-focus .rf-art-bottom,#ruby-focus .rf-number{font-family:Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.13em;line-height:1.4}
+#ruby-focus .rf-kicker{color:var(--rf-accent);margin-bottom:22px}
+#ruby-focus .rf-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--rf-accent);margin-right:7px}
+#ruby-focus .rf-lead{font-size:clamp(16px,1.6vw,23px);max-width:35em;margin-top:24px;color:var(--rf-muted);line-height:1.8}
+#ruby-focus .rf-actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:32px}
+#ruby-focus a.rf-primary,#ruby-focus a.rf-link{display:inline-flex;align-items:center;gap:12px;text-decoration:none;line-height:1.5;font-weight:700}
+#ruby-focus a.rf-primary{background:var(--rf-ink);color:white;border:1px solid var(--rf-ink);padding:15px 23px;border-radius:4px;font-size:15px}
+#ruby-focus a.rf-primary:hover{background:var(--rf-accent);border-color:var(--rf-accent)}
+#ruby-focus a.rf-link{color:var(--rf-accent);border-bottom:1px solid currentColor;padding:4px 0;font-size:15px}
+#ruby-focus a:focus-visible{outline:3px solid #4589e0;outline-offset:4px}
+#ruby-focus .rf-art{background:#183d35;color:#d9eadb;border-radius:8px;aspect-ratio:1.08;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:32px 32px}
+#ruby-focus .rf-art-top,#ruby-focus .rf-art-bottom{position:absolute;left:6%;right:6%;display:flex;justify-content:space-between;gap:6px;font-size:clamp(8px,1vw,12px);color:#d9eadb}
+#ruby-focus .rf-art-top{top:6%}#ruby-focus .rf-art-bottom{bottom:6%}
+#ruby-focus .rf-orbit{width:68%;aspect-ratio:1;position:relative;display:grid;place-items:center}
+#ruby-focus .rf-orbit i{position:absolute;inset:0;border:1px solid #a7d3b5;border-radius:50%;transform:rotate(0deg) scaleY(.48)}
+#ruby-focus .rf-orbit i:nth-child(2){transform:rotate(60deg) scaleY(.48)}
+#ruby-focus .rf-orbit i:nth-child(3){transform:rotate(120deg) scaleY(.48)}
+#ruby-focus .rf-orbit b{display:grid;place-items:center;width:22%;aspect-ratio:1;border-radius:50%;background:#c5e6ba;color:#183d35;font-size:clamp(16px,2.2vw,36px);z-index:1;letter-spacing:-.06em}
+#ruby-focus .rf-section{padding:clamp(44px,6vw,96px) 0;border-bottom:1px solid var(--rf-line);scroll-margin-top:80px}
+#ruby-focus .rf-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+#ruby-focus .rf-card{background:#fffefa;border:1px solid var(--rf-line);border-radius:6px;padding:clamp(20px,2.4vw,36px);min-width:0}
+#ruby-focus .rf-number{display:block;color:var(--rf-accent);font-size:22px;margin-bottom:24px}
+#ruby-focus .rf-en{color:var(--rf-accent);margin-bottom:8px}
+#ruby-focus .rf-card h3{margin-bottom:12px;overflow-wrap:anywhere}
+#ruby-focus .rf-card p:not(.rf-en),#ruby-focus .rf-service-list p,#ruby-focus .rf-contact p:not(.rf-kicker){font-size:16px;color:var(--rf-muted);line-height:1.8}
+#ruby-focus .rf-card .rf-link{margin-top:16px}
+#ruby-focus .rf-services{background:#e8eee6}
+#ruby-focus .rf-service-list{margin-top:28px;border-top:1px solid var(--rf-line)}
+#ruby-focus .rf-service-list>div{display:grid;grid-template-columns:60px 1fr 1.4fr;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--rf-line)}
+#ruby-focus .rf-service-list b{color:var(--rf-accent)}
+#ruby-focus .rf-more{margin-top:24px}
+#ruby-focus .rf-contact{background:#183d35;color:#fff;padding:clamp(44px,5vw,80px) 0}
+#ruby-focus .rf-contact .rf-kicker,#ruby-focus .rf-contact p:not(.rf-kicker){color:#d9eadb}
+#ruby-focus .rf-contact p:not(.rf-kicker){margin:12px 0 22px}
+#ruby-focus .rf-contact a.rf-primary{background:#d9eadb;color:#183d35;border-color:#d9eadb}
+@media(max-width:760px){#ruby-focus .rf-hero-grid,#ruby-focus .rf-cards{grid-template-columns:1fr}#ruby-focus .rf-art{aspect-ratio:1.6;margin-top:22px}#ruby-focus .rf-orbit{width:42%}#ruby-focus .rf-service-list>div{grid-template-columns:32px 1fr;gap:8px}#ruby-focus .rf-service-list p{grid-column:2}#ruby-focus .rf-number{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){#ruby-focus *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
